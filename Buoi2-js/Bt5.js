@@ -1,0 +1,12 @@
+let a = 15;
+let b = 4;
+let hieu = a-b;
+console.log(hieu);
+let thuong = a/b;
+console.log(thuong);
+let tich = a*b;
+console.log(tich);
+let duso = a%b;
+console.log(duso);
+let luythua = a**b;
+console.log(luythua);
